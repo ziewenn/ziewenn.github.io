@@ -5203,5 +5203,6 @@
 {"type":"epdk","id":24431,"lat":39.9869,"lon":32.612005,"tags":{"name":"Ac Kanaryalılar Sitesi","operator":"Mycharge","addr:city":"Etimesgut","charge:info":"Mycharge · AC 22 kW ×4","charge:ac_kw":"22"}},
 {"type":"epdk","id":24439,"lat":40.557169,"lon":33.613797,"tags":{"name":"Tuz Life Otel AC","operator":"Aostechnology","addr:city":"Çankırı","charge:info":"Aostechnology · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":24444,"lat":39.778752,"lon":30.509496,"tags":{"name":"Garpark Otopark Hizmeleri","operator":"Aksa Şarj","addr:city":"Tepebaşı","charge:info":"Aksa Şarj · AC 22 kW · AC 11 kW ×4 · Yeşil enerji","charge:ac_kw":"22"}},
-{"type":"epdk","id":24451,"lat":37.219878,"lon":27.662437,"tags":{"name":"Lena Bodrum - Volkswagen","operator":"D-Charge","addr:city":"Milas","charge:info":"D-Charge · AC 22 kW","charge:ac_kw":"22"}}
+{"type":"epdk","id":24451,"lat":37.219878,"lon":27.662437,"tags":{"name":"Lena Bodrum - Volkswagen","operator":"D-Charge","addr:city":"Milas","charge:info":"D-Charge · AC 22 kW","charge:ac_kw":"22"}},
+{"type":"epdk","id":24480,"lat":40.783868,"lon":29.977374,"tags":{"name":"Green Hill Sitesi","operator":"Sepaş Akıllı Çözümler Anonim Şirketi","addr:city":"İzmit","charge:info":"Sepaş Akıllı Çözümler Anonim Şirketi · AC 11 kW ×2","charge:ac_kw":"11"}}
 ]}
