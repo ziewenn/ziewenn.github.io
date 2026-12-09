@@ -4594,7 +4594,7 @@
 {"type":"epdk","id":20894,"lat":40.745788,"lon":30.329309,"tags":{"name":"Q8 Akademi Sitesi, Serdivan - AC 1, AC 2, AC 3","operator":"Otopriz","addr:city":"Serdivan","charge:info":"Otopriz · AC 22 kW ×3","charge:ac_kw":"22"}},
 {"type":"epdk","id":20902,"lat":37.759391,"lon":30.566836,"tags":{"name":"Şahinbey Sitesi","operator":"Bladeco","addr:city":"Isparta","charge:info":"Bladeco · AC 11 kW","charge:ac_kw":"11"}},
 {"type":"epdk","id":20910,"lat":39.665591,"lon":34.494839,"tags":{"name":"Bünyamin'in Yer Et Lokantası","operator":"Solinved","addr:city":"Yerköy","charge:info":"Solinved · AC 11 kW","charge:ac_kw":"11"}},
-{"type":"epdk","id":20928,"lat":37.97847,"lon":32.52003,"tags":{"name":"Japon Kyoto Prkı","operator":"Evbee","addr:city":"Karatay","charge:info":"Evbee · AC 22 kW","charge:ac_kw":"22"}},
+{"type":"epdk","id":20928,"lat":37.97847,"lon":32.52003,"tags":{"name":"Japon Kyoto Prkı","operator":"Trugo","addr:city":"Karatay","charge:info":"Trugo · AC 22 kW · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":20932,"lat":41.110905,"lon":28.989374,"tags":{"name":"Marriott İnvest Vadi","operator":"Fastin Energy","addr:city":"Sarıyer","charge:info":"Fastin Energy · AC 22 kW","charge:ac_kw":"22"}},
 {"type":"epdk","id":20933,"lat":36.695604,"lon":31.597822,"tags":{"name":"Crystal Admiral Hotel","operator":"Tunçmatik","addr:city":"Manavgat","charge:info":"Tunçmatik · AC 22 kW ×5","charge:ac_kw":"22"}},
 {"type":"epdk","id":20941,"lat":39.9451,"lon":32.6868,"tags":{"name":"Türk Hava Kurumu Üniversitesi","operator":"OnCharge","addr:city":"Etimesgut","charge:info":"OnCharge · AC 22 kW ×4 · Yeşil enerji","charge:ac_kw":"22"}},
@@ -5046,7 +5046,6 @@
 {"type":"epdk","id":23514,"lat":38.34914,"lon":38.2997,"tags":{"name":"Mövenpick Malatya Hotel","operator":"Trugo","addr:city":"Yeşilyurt","charge:info":"Trugo · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":23521,"lat":39.903021,"lon":32.690037,"tags":{"name":"Vakıflar Genel Müdürlüğü","operator":"Trugo","addr:city":"Etimesgut","charge:info":"Trugo · AC 22 kW ×6 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":23527,"lat":36.93825,"lon":28.81073,"tags":{"name":"Zeplin Çınar Otel","operator":"ZEPLİN CAR rental","addr:city":"Köyceğiz","charge:info":"ZEPLİN CAR rental · AC 22 kW ×2","charge:ac_kw":"22"}},
-{"type":"epdk","id":23530,"lat":40.236451,"lon":29.061628,"tags":{"name":"Biçen Plaza","operator":"Aksa Şarj","addr:city":"Osmangazi","charge:info":"Aksa Şarj · AC 22 kW ×4 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":23543,"lat":37.02847,"lon":35.299492,"tags":{"name":"Ata Plaza","operator":"Voltrun","addr:city":"Seyhan","charge:info":"Voltrun · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":23560,"lat":38.247603,"lon":26.379461,"tags":{"name":"Mar Monte Alaçatı","operator":"varr TM","addr:city":"Çeşme","charge:info":"varr TM · AC 11 kW","charge:ac_kw":"11"}},
 {"type":"epdk","id":23577,"lat":41.008693,"lon":29.153601,"tags":{"name":"Educıty Otel","operator":"Aarcona","addr:city":"Ümraniye","charge:info":"Aarcona · AC 22 kW","charge:ac_kw":"22"}},
@@ -5162,9 +5161,13 @@
 {"type":"epdk","id":24525,"lat":37.96113,"lon":40.16228,"tags":{"name":"Asplus Diyartrend Life Sitesi","operator":"Asplus","addr:city":"Kayapınar","charge:info":"Asplus · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":24526,"lat":37.94002,"lon":40.14676,"tags":{"name":"Asplus Kayalar Towers Sitesi","operator":"Asplus","addr:city":"Kayapınar","charge:info":"Asplus · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":24527,"lat":37.96941,"lon":40.16119,"tags":{"name":"Asplus Zana Lezgin Marka Park Evleri","operator":"Asplus","addr:city":"Kayapınar","charge:info":"Asplus · AC 22 kW ×2","charge:ac_kw":"22"}},
+{"type":"epdk","id":24559,"lat":36.915786,"lon":30.805192,"tags":{"name":"Antalya Havalimanı Dış Hatlar","operator":"ZES","addr:city":"Muratpaşa","charge:info":"ZES · AC 22 kW · Yeşil enerji","charge:ac_kw":"22"}},
+{"type":"epdk","id":24563,"lat":41.027445,"lon":29.232759,"tags":{"name":"Çekmeköy Nikah Sarayı","operator":"ZES","addr:city":"Çekmeköy","charge:info":"ZES · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":24564,"lat":37.971279,"lon":34.685515,"tags":{"name":"Econ - Nesob 02","operator":"Energy Chargıng Operator Network Econ","addr:city":"Niğde","charge:info":"Energy Chargıng Operator Network Econ · AC 11 kW","charge:ac_kw":"11"}},
+{"type":"epdk","id":24565,"lat":36.660607,"lon":34.408481,"tags":{"name":"Doramar Resort Otel","operator":"ZES","addr:city":"Erdemli","charge:info":"ZES · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":24579,"lat":40.982614,"lon":27.570292,"tags":{"name":"Ege Diyaliz Merkezi","operator":"WAT Mobilite","addr:city":"Süleymanpaşa","charge:info":"WAT Mobilite · AC 22 kW · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":24580,"lat":41.008499,"lon":28.901703,"tags":{"name":"Topkapı-29","operator":"Orkoşarj","addr:city":"Zeytinburnu","charge:info":"Orkoşarj · AC 22 kW ×9","charge:ac_kw":"22"}},
 {"type":"epdk","id":24588,"lat":41.075014,"lon":28.697753,"tags":{"name":"Orkoşarj Vaditepe-10 Ac","operator":"Orkoşarj","addr:city":"Başakşehir","charge:info":"Orkoşarj · AC 11 kW ×10","charge:ac_kw":"11"}},
-{"type":"epdk","id":24593,"lat":41.038072,"lon":29.266266,"tags":{"name":"Sev Amerikan Lisesi","operator":"Solarşarj","addr:city":"Çekmeköy","charge:info":"Solarşarj · AC 11 kW ×2","charge:ac_kw":"11"}}
+{"type":"epdk","id":24593,"lat":41.038072,"lon":29.266266,"tags":{"name":"Sev Amerikan Lisesi","operator":"Solarşarj","addr:city":"Çekmeköy","charge:info":"Solarşarj · AC 11 kW ×2","charge:ac_kw":"11"}},
+{"type":"epdk","id":24598,"lat":37.8336,"lon":27.86719,"tags":{"name":"Lotus Teras Rezidans","operator":"Elaris Elektrikli Araç Şarj Hizmetleri","addr:city":"Efeler","charge:info":"Elaris Elektrikli Araç Şarj Hizmetleri · AC 22 kW ×2 · AC 11 kW ×3","charge:ac_kw":"22"}}
 ]}
