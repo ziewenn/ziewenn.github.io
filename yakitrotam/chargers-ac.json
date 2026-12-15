@@ -1057,7 +1057,6 @@
 {"type":"epdk","id":3786,"lat":41.0628,"lon":29.0052,"tags":{"name":"Maslak Link Plaza","operator":"PLECO advertise.charge.","addr:city":"Sarıyer","charge:info":"PLECO advertise.charge. · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":3788,"lat":41.0642,"lon":29.011,"tags":{"name":"Maslak Olive Plaza","operator":"PLECO advertise.charge.","addr:city":"Sarıyer","charge:info":"PLECO advertise.charge. · AC 22 kW ×4","charge:ac_kw":"22"}},
 {"type":"epdk","id":3791,"lat":40.593888,"lon":31.805277,"tags":{"name":"Palazzo Kartalkaya","operator":"PLECO advertise.charge.","addr:city":"Bolu","charge:info":"PLECO advertise.charge. · AC 22 kW ×2","charge:ac_kw":"22"}},
-{"type":"epdk","id":3797,"lat":41.174323,"lon":28.909585,"tags":{"name":"Doğa koleji Eyüp 1","operator":"Magıc Lıne","addr:city":"Eyüpsultan","charge:info":"Magıc Lıne · AC 22 kW · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":3799,"lat":39.282566,"lon":26.659245,"tags":{"name":"Vzx / Ivy Saılıng Resort Hotel","operator":"Vizyoneks","addr:city":"Ayvalık","charge:info":"Vizyoneks · AC 22 kW","charge:ac_kw":"22"}},
 {"type":"epdk","id":3810,"lat":41.024408,"lon":29.216767,"tags":{"name":"Ormanköy Çekmeköy","operator":"G-Charge","addr:city":"Çekmeköy","charge:info":"G-Charge · AC 11 kW ×28","charge:ac_kw":"11"}},
 {"type":"epdk","id":3811,"lat":40.922405,"lon":29.317436,"tags":{"name":"Teknopark İstanbul A.ş.","operator":"G-Charge","addr:city":"Pendik","charge:info":"G-Charge · AC 22 kW ×24 · AC 11 kW ×24","charge:ac_kw":"22"}},
@@ -2857,7 +2856,6 @@
 {"type":"epdk","id":10783,"lat":38.5907,"lon":39.2564,"tags":{"name":"Yıldızlar Oto. Elazığ Ac","operator":"Greendrive","addr:city":"Elazığ","charge:info":"Greendrive · AC 22 kW","charge:ac_kw":"22"}},
 {"type":"epdk","id":10795,"lat":38.162781,"lon":26.816649,"tags":{"name":"Lerna Turizm - Power Elektronik Şarj İstasyonu","operator":"Power Elektronik Sanayi Ve Ticaret Limited Şirketi","addr:city":"Seferihisar","charge:info":"Power Elektronik Sanayi Ve Ticaret Limited Şirketi · AC 11 kW","charge:ac_kw":"11"}},
 {"type":"epdk","id":10808,"lat":41.154326,"lon":27.837054,"tags":{"name":"Zeplin Çorlu","operator":"ZEPLİN CAR rental","addr:city":"Çorlu","charge:info":"ZEPLİN CAR rental · AC 11 kW","charge:ac_kw":"11"}},
-{"type":"epdk","id":10810,"lat":40.900236,"lon":29.188662,"tags":{"name":"Royal Garden Kartal Sitesi","operator":"Solarşarj","addr:city":"Kartal","charge:info":"Solarşarj · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":10812,"lat":38.557595,"lon":43.314915,"tags":{"name":"Aydınlar Oto Ac","operator":"Greendrive","addr:city":"Tuşba","charge:info":"Greendrive · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":10825,"lat":36.493302,"lon":32.942416,"tags":{"name":"Clean Bungalov Tatil Köyü Zeyve","operator":"ZES","addr:city":"Ermenek","charge:info":"ZES · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":10828,"lat":38.356231,"lon":31.409019,"tags":{"name":"Garp Otel Akşehir Konya","operator":"ZES","addr:city":"Akşehir","charge:info":"ZES · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
@@ -5171,5 +5169,6 @@
 {"type":"epdk","id":24617,"lat":41.058768,"lon":41.005883,"tags":{"name":"Pordanis Hotel","operator":"Trugo","addr:city":"Çamlıhemşin","charge:info":"Trugo · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":24620,"lat":41.025515,"lon":29.052411,"tags":{"name":"Mesa Flora Evleri","operator":"Trugo","addr:city":"Üsküdar","charge:info":"Trugo · AC 22 kW ×3 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":24621,"lat":41.078097,"lon":28.249807,"tags":{"name":"Silivri Devlet Hastanesi Başhekimlik","operator":"Trugo","addr:city":"Silivri","charge:info":"Trugo · AC 22 kW · Yeşil enerji","charge:ac_kw":"22"}},
-{"type":"epdk","id":24639,"lat":40.201049,"lon":28.963398,"tags":{"name":"Mef Ac-2","operator":"Greenwatt","addr:city":"Nilüfer","charge:info":"Greenwatt · AC 22 kW · AC 11 kW","charge:ac_kw":"22"}}
+{"type":"epdk","id":24639,"lat":40.201049,"lon":28.963398,"tags":{"name":"Mef Ac-2","operator":"Greenwatt","addr:city":"Nilüfer","charge:info":"Greenwatt · AC 22 kW · AC 11 kW","charge:ac_kw":"22"}},
+{"type":"epdk","id":24664,"lat":41.020112,"lon":29.168957,"tags":{"name":"Sinpaş Central Life","operator":"Solarşarj","addr:city":"Ümraniye","charge:info":"Solarşarj · AC 11 kW ×6","charge:ac_kw":"11"}}
 ]}
