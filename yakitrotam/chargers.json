@@ -8146,5 +8146,7 @@
 {"type":"epdk","id":24662,"lat":37.18636,"lon":33.233551,"tags":{"name":"Opet Haraniler Petrol","operator":"Ovolt","addr:city":"Karaman","charge:info":"Ovolt · CCS 180 kW ×2 · Yeşil enerji","charge:ccs_kw":"180","charge:price":"14.49"}},
 {"type":"epdk","id":24668,"lat":38.684469,"lon":35.238219,"tags":{"name":"Opet Aytur Petrol","operator":"Ovolt","addr:city":"İncesu","charge:info":"Ovolt · CCS 240 kW ×2 · Yeşil enerji","charge:ccs_kw":"240","charge:price":"14.49"}},
 {"type":"epdk","id":24669,"lat":38.784407,"lon":35.247723,"tags":{"name":"Opet Halil Aydın Akaryakıt","operator":"Ovolt","addr:city":"İncesu","charge:info":"Ovolt · CCS 180 kW ×2 · Yeşil enerji","charge:ccs_kw":"180","charge:price":"14.49"}},
-{"type":"epdk","id":24674,"lat":37.850905,"lon":32.477289,"tags":{"name":"Astorşarj Meram Temaşehir Konutları","operator":"Astor","addr:city":"Meram","charge:info":"Astor · CCS 160 kW ×2","charge:ccs_kw":"160","charge:price":"13.99"}}
+{"type":"epdk","id":24674,"lat":37.850905,"lon":32.477289,"tags":{"name":"Astorşarj Meram Temaşehir Konutları","operator":"Astor","addr:city":"Meram","charge:info":"Astor · CCS 160 kW ×2","charge:ccs_kw":"160","charge:price":"13.99"}},
+{"type":"epdk","id":24692,"lat":41.092657,"lon":28.919632,"tags":{"name":"Gaziosmanpaşa Güney İstanbul","operator":"Tesla","addr:city":"Gaziosmanpaşa","charge:info":"Tesla · CCS 250 kW ×8","charge:ccs_kw":"250"}},
+{"type":"epdk","id":24697,"lat":41.01956,"lon":28.79114,"tags":{"name":"Pirim Gıda -  Merkez","operator":"PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.","addr:city":"Küçükçekmece","charge:info":"PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ. · CCS 180 kW ×2","charge:ccs_kw":"180"}}
 ]}

@@ -5154,5 +5154,6 @@
 {"type":"epdk","id":24621,"lat":41.078097,"lon":28.249807,"tags":{"name":"Silivri Devlet Hastanesi Başhekimlik","operator":"Trugo","addr:city":"Silivri","charge:info":"Trugo · AC 22 kW · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":24639,"lat":40.201049,"lon":28.963398,"tags":{"name":"Mef Ac-2","operator":"Greenwatt","addr:city":"Nilüfer","charge:info":"Greenwatt · AC 22 kW · AC 11 kW","charge:ac_kw":"22"}},
 {"type":"epdk","id":24664,"lat":41.020112,"lon":29.168957,"tags":{"name":"Sinpaş Central Life","operator":"Solarşarj","addr:city":"Ümraniye","charge:info":"Solarşarj · AC 11 kW ×6","charge:ac_kw":"11"}},
-{"type":"epdk","id":24670,"lat":40.77805,"lon":29.971639,"tags":{"name":"Akven Premium Office","operator":"Sepaş Akıllı Çözümler Anonim Şirketi","addr:city":"İzmit","charge:info":"Sepaş Akıllı Çözümler Anonim Şirketi · AC 22 kW ×2","charge:ac_kw":"22"}}
+{"type":"epdk","id":24670,"lat":40.77805,"lon":29.971639,"tags":{"name":"Akven Premium Office","operator":"Sepaş Akıllı Çözümler Anonim Şirketi","addr:city":"İzmit","charge:info":"Sepaş Akıllı Çözümler Anonim Şirketi · AC 22 kW ×2","charge:ac_kw":"22"}},
+{"type":"epdk","id":24679,"lat":41.012773,"lon":28.644501,"tags":{"name":"Ekinoks AVM","operator":"Tunçmatik","addr:city":"Beylikdüzü","charge:info":"Tunçmatik · AC 22 kW ×2","charge:ac_kw":"22"}}
 ]}
