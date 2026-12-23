@@ -5139,5 +5139,8 @@
 {"type":"epdk","id":24686,"lat":41.065335,"lon":28.832352,"tags":{"name":"İstoç Genel Müdürlük","operator":"ZES","addr:city":"Bağcılar","charge:info":"ZES · AC 22 kW ×2","charge:ac_kw":"22"}},
 {"type":"epdk","id":24688,"lat":39.916011,"lon":32.85871,"tags":{"name":"Parktürk Kocatepe Ankara","operator":"ZES","addr:city":"Çankaya","charge:info":"ZES · AC 22 kW","charge:ac_kw":"22"}},
 {"type":"epdk","id":24709,"lat":40.744249,"lon":30.0478,"tags":{"name":"Vedat Yapı Prime Sitesi","operator":"Sepaş Akıllı Çözümler Anonim Şirketi","addr:city":"Kartepe","charge:info":"Sepaş Akıllı Çözümler Anonim Şirketi · AC 11 kW","charge:ac_kw":"11"}},
-{"type":"epdk","id":24726,"lat":38.62959,"lon":27.383554,"tags":{"name":"Yunusemre 5795 Sokak","operator":"Aostechnology","addr:city":"Yunusemre","charge:info":"Aostechnology · AC 22 kW ×4","charge:ac_kw":"22"}}
+{"type":"epdk","id":24725,"lat":37.922804,"lon":30.485325,"tags":{"name":"Bladeco Fabrika","operator":"euroLİNE","addr:city":"Gönen","charge:info":"euroLİNE · AC 22 kW","charge:ac_kw":"22"}},
+{"type":"epdk","id":24726,"lat":38.62959,"lon":27.383554,"tags":{"name":"Yunusemre 5795 Sokak","operator":"Aostechnology","addr:city":"Yunusemre","charge:info":"Aostechnology · AC 22 kW ×4","charge:ac_kw":"22"}},
+{"type":"epdk","id":24740,"lat":37.93724,"lon":40.14108,"tags":{"name":"Asplus Park Viev Sitesi","operator":"Asplus","addr:city":"Kayapınar","charge:info":"Asplus · AC 22 kW ×2","charge:ac_kw":"22"}},
+{"type":"epdk","id":24741,"lat":37.976,"lon":40.15334,"tags":{"name":"Asplus Sipan Zilan Siena Sitesi","operator":"Asplus","addr:city":"Kayapınar","charge:info":"Asplus · AC 22 kW ×2","charge:ac_kw":"22"}}
 ]}
