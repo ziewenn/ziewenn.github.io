@@ -8186,5 +8186,6 @@
 {"type":"epdk","id":24800,"lat":40.832976,"lon":29.413175,"tags":{"name":"Akse Kitapevi","operator":"Trugo","addr:city":"Gebze","charge:info":"Trugo · CCS 180 kW ×2 · AC 22 kW","charge:ccs_kw":"180","charge:ac_kw":"22","charge:price":"14.98"}},
 {"type":"epdk","id":24802,"lat":38.6844,"lon":35.2383,"tags":{"name":"Opet Aytur","operator":"WAT Mobilite","addr:city":"İncesu","charge:info":"WAT Mobilite · CCS 180 kW ×2 · Yeşil enerji","charge:ccs_kw":"180","charge:price":"14.49"}},
 {"type":"epdk","id":24803,"lat":41.125807,"lon":28.787349,"tags":{"name":"3. İstanbul Moda Evleri","operator":"Aksa Şarj","addr:city":"Başakşehir","charge:info":"Aksa Şarj · CCS 160 kW ×2 · CCS 80 kW ×2 · Yeşil enerji","charge:ccs_kw":"160","charge:price":"13.99"}},
-{"type":"epdk","id":24806,"lat":38.631466,"lon":39.255849,"tags":{"name":"Kekliktepe İş Merkezi","operator":"Trugo","addr:city":"Elazığ","charge:info":"Trugo · CCS 180 kW ×2","charge:ccs_kw":"180","charge:price":"14.98"}}
+{"type":"epdk","id":24806,"lat":38.631466,"lon":39.255849,"tags":{"name":"Kekliktepe İş Merkezi","operator":"Trugo","addr:city":"Elazığ","charge:info":"Trugo · CCS 180 kW ×2","charge:ccs_kw":"180","charge:price":"14.98"}},
+{"type":"epdk","id":24816,"lat":37.712819,"lon":34.295234,"tags":{"name":"Aksoylar Petrol","operator":"Elaris Elektrikli Araç Şarj Hizmetleri","addr:city":"Ereğli","charge:info":"Elaris Elektrikli Araç Şarj Hizmetleri · CCS 80 kW ×2","charge:ccs_kw":"80"}}
 ]}
