@@ -3446,8 +3446,6 @@
 {"type":"epdk","id":14548,"lat":40.007673,"lon":32.651589,"tags":{"name":"Önizşarj Öniz Göksu Konutları","operator":"Önizşarj","addr:city":"Yenimahalle","charge:info":"Önizşarj · AC 16.72 kW","charge:ac_kw":"16.72"}},
 {"type":"epdk","id":14549,"lat":40.007857,"lon":32.61402,"tags":{"name":"Önizşarj Armoni Life Sitesi A Blok","operator":"Önizşarj","addr:city":"Yenimahalle","charge:info":"Önizşarj · AC 19 kW","charge:ac_kw":"19"}},
 {"type":"epdk","id":14550,"lat":40.00773,"lon":32.613935,"tags":{"name":"Önizşarj Armoni Life Sitesi B Blok","operator":"Önizşarj","addr:city":"Yenimahalle","charge:info":"Önizşarj · AC 16 kW","charge:ac_kw":"16"}},
-{"type":"epdk","id":14551,"lat":39.984566,"lon":32.698242,"tags":{"name":"Önizşarj Park Mira Evleri B Blok","operator":"Önizşarj","addr:city":"Yenimahalle","charge:info":"Önizşarj · AC 22 kW","charge:ac_kw":"22"}},
-{"type":"epdk","id":14552,"lat":39.984554,"lon":32.698274,"tags":{"name":"Önizşarj Park Mira Evleri A Blok","operator":"Önizşarj","addr:city":"Yenimahalle","charge:info":"Önizşarj · AC 19 kW","charge:ac_kw":"19"}},
 {"type":"epdk","id":14553,"lat":39.942725,"lon":32.862839,"tags":{"name":"Önizşarj Kaledibi Otopark","operator":"Önizşarj","addr:city":"Altındağ","charge:info":"Önizşarj · AC 14.5 kW","charge:ac_kw":"14.5"}},
 {"type":"epdk","id":14560,"lat":36.792914,"lon":31.375294,"tags":{"name":"Armas Bella Sun","operator":"ZES","addr:city":"Manavgat","charge:info":"ZES · AC 22 kW ×2 · Yeşil enerji","charge:ac_kw":"22"}},
 {"type":"epdk","id":14561,"lat":36.889658,"lon":30.741914,"tags":{"name":"Armas Global","operator":"ZES","addr:city":"Muratpaşa","charge:info":"ZES · AC 22 kW ×4 · Yeşil enerji","charge:ac_kw":"22"}},

@@ -828,7 +828,6 @@
 {"type":"epdk","id":4296,"lat":40.975337,"lon":29.228593,"tags":{"name":"Borusan Oto Samandıra","operator":"5 Şarj","addr:city":"Sancaktepe","charge:info":"5 Şarj · CCS 300 kW ×2 · CCS 50 kW ×2 · CHAdeMO 50 kW ×2 · AC 22 kW ×3 · Yeşil enerji","charge:ccs_kw":"300","charge:chademo_kw":"50","charge:ac_kw":"22","charge:price":"15.9"}},
 {"type":"epdk","id":4297,"lat":41.002661,"lon":29.070726,"tags":{"name":"Emaar AVM","operator":"5 Şarj","addr:city":"Üsküdar","charge:info":"5 Şarj · CCS 120 kW ×6 · Yeşil enerji","charge:ccs_kw":"120","charge:price":"15.9"}},
 {"type":"epdk","id":4298,"lat":40.942752,"lon":29.373441,"tags":{"name":"PO Tuzla (Teknomak)","operator":"5 Şarj","addr:city":"Tuzla","charge:info":"5 Şarj · CCS 180 kW ×2 · Yeşil enerji","charge:ccs_kw":"180","charge:price":"15.9"}},
-{"type":"epdk","id":4305,"lat":38.71238,"lon":35.50249,"tags":{"name":"Kartal Halı Saha Sosyal Tesisleri","operator":"Mycharge","addr:city":"Melikgazi","charge:info":"Mycharge · CCS 90 kW ×2","charge:ccs_kw":"90"}},
 {"type":"epdk","id":4308,"lat":38.74443,"lon":35.327211,"tags":{"name":"Arcona / KAYSERİ SERBEST BÖLGE","operator":"Aarcona","addr:city":"Melikgazi","charge:info":"Aarcona · CCS 60 kW ×2 · AC 22 kW ×2","charge:ccs_kw":"60","charge:ac_kw":"22"}},
 {"type":"epdk","id":4310,"lat":38.63072,"lon":34.80053,"tags":{"name":"Arcona / Millocal Restorant","operator":"Aarcona","addr:city":"Nevşehir","charge:info":"Aarcona · CCS 30 kW ×2","charge:ccs_kw":"30"}},
 {"type":"epdk","id":4312,"lat":36.688185,"lon":33.401,"tags":{"name":"Mutuna Zeytinyağı","operator":"Powerşarj","addr:city":"Mut","charge:info":"Powerşarj · CCS 180 kW ×2","charge:ccs_kw":"180"}},
@@ -6263,7 +6262,6 @@
 {"type":"epdk","id":19818,"lat":41.32492,"lon":33.775009,"tags":{"name":"Renault Elif 2","operator":"Aksa Şarj","addr:city":"Kastamonu","charge:info":"Aksa Şarj · CCS 160 kW ×2 · AC 22 kW · Yeşil enerji","charge:ccs_kw":"160","charge:ac_kw":"22","charge:price":"13.99"}},
 {"type":"epdk","id":19820,"lat":39.8819,"lon":32.6587,"tags":{"name":"İskitler Döner Eskişehir Yolu","operator":"Neva Şarj","addr:city":"Etimesgut","charge:info":"Neva Şarj · CCS 120 kW ×2","charge:ccs_kw":"120"}},
 {"type":"epdk","id":19828,"lat":40.014703,"lon":32.827966,"tags":{"name":"Gamador Bravo Dc","operator":"Epsıs","addr:city":"Keçiören","charge:info":"Epsıs · CCS 80 kW ×2","charge:ccs_kw":"80"}},
-{"type":"epdk","id":19838,"lat":41.14938,"lon":28.6387,"tags":{"name":"Arslanlar Elektrik","operator":"Voltrun","addr:city":"Arnavutköy","charge:info":"Voltrun · CCS 200 kW ×2 · Yeşil enerji","charge:ccs_kw":"200","charge:price":"13.9"}},
 {"type":"epdk","id":19848,"lat":36.7795,"lon":34.5835,"tags":{"name":"Navona Otel","operator":"Autovolt","addr:city":"Yenişehir","charge:info":"Autovolt · CCS 180 kW ×2","charge:ccs_kw":"180"}},
 {"type":"epdk","id":19852,"lat":40.256951,"lon":29.06203,"tags":{"name":"As Outlet","operator":"WAT Mobilite","addr:city":"Osmangazi","charge:info":"WAT Mobilite · CCS 180 kW ×2 · Yeşil enerji","charge:ccs_kw":"180","charge:price":"14.49"}},
 {"type":"epdk","id":19853,"lat":36.900275,"lon":30.706775,"tags":{"name":"Opet Acente Muratpaşa","operator":"WAT Mobilite","addr:city":"Muratpaşa","charge:info":"WAT Mobilite · CCS 159 kW ×2 · Yeşil enerji","charge:ccs_kw":"159","charge:price":"14.49"}},
@@ -8192,5 +8190,6 @@
 {"type":"epdk","id":24820,"lat":41.066396,"lon":28.865382,"tags":{"name":"Tekstilkent Dc","operator":"Eka Enerji","addr:city":"Esenler","charge:info":"Eka Enerji · CCS 180 kW ×4 · Yeşil enerji","charge:ccs_kw":"180"}},
 {"type":"epdk","id":24823,"lat":40.98638,"lon":29.28288,"tags":{"name":"Sultanbeyli Devlet Hastanesi-2","operator":"Q Charge","addr:city":"Sultanbeyli","charge:info":"Q Charge · CCS 120 kW ×4","charge:ccs_kw":"120"}},
 {"type":"epdk","id":24825,"lat":37.046141,"lon":35.393632,"tags":{"name":"Adana - Sarıçam - Doğal Yeşil Fırın","operator":"Voltgo","addr:city":"Sarıçam","charge:info":"Voltgo · CCS 120 kW ×2 · CCS 40 kW","charge:ccs_kw":"120"}},
-{"type":"epdk","id":24827,"lat":38.223642,"lon":26.828084,"tags":{"name":"Egenar Akaryakıt","operator":"Tora","addr:city":"Seferihisar","charge:info":"Tora · CCS 180 kW ×2","charge:ccs_kw":"180"}}
+{"type":"epdk","id":24827,"lat":38.223642,"lon":26.828084,"tags":{"name":"Egenar Akaryakıt","operator":"Tora","addr:city":"Seferihisar","charge:info":"Tora · CCS 180 kW ×2","charge:ccs_kw":"180"}},
+{"type":"epdk","id":24845,"lat":38.442911,"lon":27.20498,"tags":{"name":"Forum Bornova Evleri","operator":"otoWATT","addr:city":"Bornova","charge:info":"otoWATT · CCS 40 kW ×2 · Yeşil enerji","charge:ccs_kw":"40"}}
 ]}
