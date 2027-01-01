@@ -8191,5 +8191,6 @@
 {"type":"epdk","id":24885,"lat":40.389194,"lon":29.141444,"tags":{"name":"Oksijen 68 İstanbul Yönü, Gemlik, Bursa","operator":"Eşarj","addr:city":"Gemlik","charge:info":"Eşarj · CCS 120 kW ×4 · Yeşil enerji","charge:ccs_kw":"120","charge:price":"14.9"}},
 {"type":"epdk","id":24886,"lat":40.389611,"lon":29.139944,"tags":{"name":"Oksijen 68 İzmir Yönü, Gemlik, Bursa","operator":"Eşarj","addr:city":"Gemlik","charge:info":"Eşarj · CCS 120 kW ×4 · Yeşil enerji","charge:ccs_kw":"120","charge:price":"14.9"}},
 {"type":"epdk","id":24887,"lat":40.681639,"lon":29.467278,"tags":{"name":"Oksijen 14 İstanbul Yönü, Altınova, Yalova","operator":"Eşarj","addr:city":"Altınova","charge:info":"Eşarj · CCS 120 kW ×4 · Yeşil enerji","charge:ccs_kw":"120","charge:price":"14.9"}},
-{"type":"epdk","id":24888,"lat":40.684611,"lon":29.468028,"tags":{"name":"Oksijen 14 İzmir Yönü, Altınova, Yalova","operator":"Eşarj","addr:city":"Altınova","charge:info":"Eşarj · CCS 120 kW ×4 · Yeşil enerji","charge:ccs_kw":"120","charge:price":"14.9"}}
+{"type":"epdk","id":24888,"lat":40.684611,"lon":29.468028,"tags":{"name":"Oksijen 14 İzmir Yönü, Altınova, Yalova","operator":"Eşarj","addr:city":"Altınova","charge:info":"Eşarj · CCS 120 kW ×4 · Yeşil enerji","charge:ccs_kw":"120","charge:price":"14.9"}},
+{"type":"epdk","id":24889,"lat":36.695545,"lon":34.442911,"tags":{"name":"PO Mezitli-Selim Can Oğulları PO","operator":"5 Şarj","addr:city":"Mezitli","charge:info":"5 Şarj · CCS 150 kW ×2 · Yeşil enerji","charge:ccs_kw":"150","charge:price":"15.9"}}
 ]}
